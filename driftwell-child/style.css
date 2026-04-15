@@ -1,0 +1,17 @@
+/*
+Theme Name:   DriftWell
+Theme URI:    https://driftwell.studio
+Template:     blocksy
+Author:       DriftWell Studio
+Author URI:   https://driftwell.studio
+Description:  DriftWell child theme for Blocksy. Slow, editorial e-commerce — sand, charcoal, amber. Custom homepage template, WooCommerce overrides for the shop archive and product detail page.
+Version:      0.1.0
+Requires PHP: 7.4
+License:      GPL-2.0-or-later
+License URI:  https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain:  driftwell
+Tags:         e-commerce, editorial, minimal, serif, woocommerce
+*/
+
+/* Theme CSS is split across assets/css/ and enqueued from functions.php.
+   Do NOT write styles in this file — keep it as the theme manifest only. */

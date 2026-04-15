@@ -1,0 +1,390 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>DriftWell — Objects for a softer life</title>
+    <meta
+      name="description"
+      content="Considered goods for slow mornings and sun-warmed evenings. Sand, stone, amber — made to outlast trend."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Montserrat:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="announce">
+      <p>Complimentary shipping on orders over $120 — ends Sunday.</p>
+    </div>
+
+    <header class="nav" data-nav>
+      <a class="nav__brand" href="#">DriftWell</a>
+      <nav class="nav__links" aria-label="Primary">
+        <a href="#shop">Shop</a>
+        <a href="#collections">Collections</a>
+        <a href="#bundles">Bundles</a>
+        <a href="#journal">Journal</a>
+      </nav>
+      <div class="nav__actions">
+        <button class="nav__icon" aria-label="Search">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        </button>
+        <button class="nav__icon" aria-label="Account">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>
+        </button>
+        <a class="nav__cart" href="#cart" aria-label="Cart">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 7h14l-1.5 11a2 2 0 0 1-2 1.8h-7a2 2 0 0 1-2-1.8L5 7Z"/><path d="M9 7a3 3 0 1 1 6 0"/></svg>
+          <span class="nav__count">2</span>
+        </a>
+      </div>
+    </header>
+
+    <main>
+      <!-- HERO ------------------------------------------------------ -->
+      <section class="hero">
+        <div class="hero__text">
+          <p class="eyebrow">Spring edit — 2026</p>
+          <h1>
+            Objects for a <em>softer</em><br />
+            life, at the edge<br />
+            of the tide.
+          </h1>
+          <p class="hero__lede">
+            DriftWell is a small studio collecting ceramics, linen, and brass
+            for the kind of home that smells faintly of salt. Each piece is
+            chosen once, kept long.
+          </p>
+          <div class="hero__cta">
+            <a class="btn btn--solid" href="#shop">Shop the edit</a>
+            <a class="btn btn--ghost" href="#story">Our story</a>
+          </div>
+          <dl class="hero__meta">
+            <div><dt>Studio</dt><dd>Lisbon + Porto</dd></div>
+            <div><dt>Makers</dt><dd>14 partners</dd></div>
+            <div><dt>Lead time</dt><dd>3–7 days</dd></div>
+          </dl>
+        </div>
+        <figure class="hero__media">
+          <img
+            src="https://picsum.photos/seed/driftwell-hero-linen/1200/1500"
+            alt="Linen draped over a pale oak chair beside a ceramic carafe"
+            loading="eager"
+          />
+          <figcaption>No. 04 — Sable linen, washed hand-loom</figcaption>
+        </figure>
+      </section>
+
+      <!-- MARQUEE --------------------------------------------------- -->
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee__track">
+          <span>Ceramics</span><span aria-hidden="true">•</span>
+          <span>Linen</span><span aria-hidden="true">•</span>
+          <span>Brass</span><span aria-hidden="true">•</span>
+          <span>Paper</span><span aria-hidden="true">•</span>
+          <span>Scent</span><span aria-hidden="true">•</span>
+          <span>Glass</span><span aria-hidden="true">•</span>
+          <span>Stone</span><span aria-hidden="true">•</span>
+          <span>Wood</span><span aria-hidden="true">•</span>
+          <!-- duplicate for seamless loop -->
+          <span>Ceramics</span><span aria-hidden="true">•</span>
+          <span>Linen</span><span aria-hidden="true">•</span>
+          <span>Brass</span><span aria-hidden="true">•</span>
+          <span>Paper</span><span aria-hidden="true">•</span>
+          <span>Scent</span><span aria-hidden="true">•</span>
+          <span>Glass</span><span aria-hidden="true">•</span>
+          <span>Stone</span><span aria-hidden="true">•</span>
+          <span>Wood</span><span aria-hidden="true">•</span>
+        </div>
+      </div>
+
+      <!-- NEW ARRIVALS — asymmetric grid ---------------------------- -->
+      <section class="arrivals" id="shop">
+        <header class="section-head">
+          <p class="eyebrow">New this week</p>
+          <h2>Ten small things, arrived Tuesday.</h2>
+          <a class="section-head__link" href="#all">View all ten →</a>
+        </header>
+
+        <div class="arrivals__grid">
+          <article class="product product--tall" style="--i: 1">
+            <a href="#">
+              <div class="product__media">
+                <img src="https://picsum.photos/seed/dw-carafe/700/900" alt="" />
+                <span class="product__tag">Just in</span>
+              </div>
+              <div class="product__body">
+                <h3>Low-Tide Carafe</h3>
+                <p class="product__meta">Stoneware, 1.2L · Bruno Vaz</p>
+                <p class="product__price">$84</p>
+              </div>
+            </a>
+          </article>
+
+          <article class="product" style="--i: 2">
+            <a href="#">
+              <div class="product__media">
+                <img src="https://picsum.photos/seed/dw-bowl/700/700" alt="" />
+              </div>
+              <div class="product__body">
+                <h3>Shallow Stone Bowl</h3>
+                <p class="product__meta">Set of two · Sand glaze</p>
+                <p class="product__price">$62</p>
+              </div>
+            </a>
+          </article>
+
+          <article class="product" style="--i: 3">
+            <a href="#">
+              <div class="product__media">
+                <img src="https://picsum.photos/seed/dw-candle/700/700" alt="" />
+              </div>
+              <div class="product__body">
+                <h3>No. 04 Amber Tallow</h3>
+                <p class="product__meta">Hand-poured, 38hr burn</p>
+                <p class="product__price">$46</p>
+              </div>
+            </a>
+          </article>
+
+          <article class="product product--wide" style="--i: 4">
+            <a href="#">
+              <div class="product__media">
+                <img src="https://picsum.photos/seed/dw-throw/1200/700" alt="" />
+                <span class="product__tag product__tag--dark">Limited — 22 made</span>
+              </div>
+              <div class="product__body">
+                <h3>Heath Throw, Sable</h3>
+                <p class="product__meta">Undyed merino, hand-loom · Porto</p>
+                <p class="product__price">$238</p>
+              </div>
+            </a>
+          </article>
+
+          <article class="product" style="--i: 5">
+            <a href="#">
+              <div class="product__media">
+                <img src="https://picsum.photos/seed/dw-tray/700/700" alt="" />
+              </div>
+              <div class="product__body">
+                <h3>Brass Pour Tray</h3>
+                <p class="product__meta">Unlacquered, will patina</p>
+                <p class="product__price">$128</p>
+              </div>
+            </a>
+          </article>
+
+          <article class="product product--tall" style="--i: 6">
+            <a href="#">
+              <div class="product__media">
+                <img src="https://picsum.photos/seed/dw-vase/700/900" alt="" />
+              </div>
+              <div class="product__body">
+                <h3>Driftwood Vessel</h3>
+                <p class="product__meta">Turned oak, food-safe oil</p>
+                <p class="product__price">$92</p>
+              </div>
+            </a>
+          </article>
+        </div>
+      </section>
+
+      <!-- EDITORIAL PULL -------------------------------------------- -->
+      <section class="pull">
+        <p class="pull__mark">“</p>
+        <blockquote>
+          We keep the catalogue small on purpose. If a piece doesn't earn its
+          place on a winter table, it doesn't come in.
+        </blockquote>
+        <cite>— Inês Mendes, founder</cite>
+      </section>
+
+      <!-- COLLECTIONS — split tiles --------------------------------- -->
+      <section class="collections" id="collections">
+        <header class="section-head">
+          <p class="eyebrow">Built slowly</p>
+          <h2>Three rooms, three tempers.</h2>
+        </header>
+
+        <div class="collections__tiles">
+          <a class="tile tile--sable" href="#">
+            <img src="https://picsum.photos/seed/dw-coll-table/900/1100" alt="" />
+            <div class="tile__body">
+              <p class="eyebrow eyebrow--light">01 · The table</p>
+              <h3>Ceramic, linen, a little brass.</h3>
+              <span class="tile__link">Enter →</span>
+            </div>
+          </a>
+          <a class="tile tile--dune" href="#">
+            <img src="https://picsum.photos/seed/dw-coll-bath/900/1100" alt="" />
+            <div class="tile__body">
+              <p class="eyebrow eyebrow--light">02 · The bath</p>
+              <h3>Salt, cedar, warm stone.</h3>
+              <span class="tile__link">Enter →</span>
+            </div>
+          </a>
+          <a class="tile tile--ember" href="#">
+            <img src="https://picsum.photos/seed/dw-coll-bed/900/1100" alt="" />
+            <div class="tile__body">
+              <p class="eyebrow eyebrow--light">03 · The bed</p>
+              <h3>Heavy linen, honest wool.</h3>
+              <span class="tile__link">Enter →</span>
+            </div>
+          </a>
+        </div>
+      </section>
+
+      <!-- BUNDLES — zig-zag ---------------------------------------- -->
+      <section class="bundles" id="bundles">
+        <header class="section-head section-head--centered">
+          <p class="eyebrow">Saved together</p>
+          <h2>Bundles, priced honestly.</h2>
+          <p class="section-head__sub">
+            Three edits we live with ourselves — each 12–18% under the sum of
+            its parts.
+          </p>
+        </header>
+
+        <div class="bundle">
+          <figure class="bundle__media">
+            <img src="https://picsum.photos/seed/dw-bundle-morning/900/900" alt="" />
+          </figure>
+          <div class="bundle__body">
+            <p class="bundle__kicker">Bundle No. 01</p>
+            <h3>The Slow Morning</h3>
+            <p>
+              Stoneware pour-over, the low-tide carafe, a linen tea towel in
+              sable, and a paper pack of Finca Tamana.
+            </p>
+            <ul class="bundle__list">
+              <li>Pour-over, matte oat</li>
+              <li>Low-Tide Carafe, 1.2L</li>
+              <li>Linen towel, washed</li>
+              <li>Beans, 250g</li>
+            </ul>
+            <div class="bundle__price">
+              <span class="bundle__now">$168</span>
+              <span class="bundle__was">$204</span>
+              <span class="bundle__save">Save $36</span>
+            </div>
+            <a class="btn btn--solid" href="#">Add the bundle</a>
+          </div>
+        </div>
+
+        <div class="bundle bundle--reverse">
+          <figure class="bundle__media">
+            <img src="https://picsum.photos/seed/dw-bundle-bath/900/900" alt="" />
+          </figure>
+          <div class="bundle__body">
+            <p class="bundle__kicker">Bundle No. 02</p>
+            <h3>The Salt Bath</h3>
+            <p>
+              Hinoki-cedar soak, a heavy waffle towel, warm-stone soap dish,
+              and the No. 04 amber tallow candle for after.
+            </p>
+            <ul class="bundle__list">
+              <li>Cedar soak, 480ml</li>
+              <li>Waffle towel, dune</li>
+              <li>Stone soap dish</li>
+              <li>Amber tallow candle</li>
+            </ul>
+            <div class="bundle__price">
+              <span class="bundle__now">$142</span>
+              <span class="bundle__was">$172</span>
+              <span class="bundle__save">Save $30</span>
+            </div>
+            <a class="btn btn--solid" href="#">Add the bundle</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- TRUST STRIP ---------------------------------------------- -->
+      <section class="trust">
+        <div>
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M3 7h13l4 4v6h-2"/><circle cx="7" cy="17" r="2"/><circle cx="17" cy="17" r="2"/><path d="M9 17h6"/></svg>
+          <h4>Free shipping over $120</h4>
+          <p>Dispatched from Porto within three working days.</p>
+        </div>
+        <div>
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M4 7h16v10a3 3 0 0 1-3 3H7a3 3 0 0 1-3-3V7Z"/><path d="M9 11h6"/><path d="M9 15h4"/></svg>
+          <h4>30-day quiet returns</h4>
+          <p>If it doesn't live with you, send it home. No forms.</p>
+        </div>
+        <div>
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7l8-4Z"/><path d="m9 12 2 2 4-4"/></svg>
+          <h4>Checkout you can trust</h4>
+          <p>Apple Pay, card, or invoice. Details never stored.</p>
+        </div>
+        <div>
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="12" cy="12" r="9"/><path d="M3.5 12h17"/><path d="M12 3c3 3 3 15 0 18"/><path d="M12 3c-3 3-3 15 0 18"/></svg>
+          <h4>Made, not manufactured</h4>
+          <p>Fourteen studios across Iberia. Signed by hand.</p>
+        </div>
+      </section>
+
+      <!-- SIGNUP ---------------------------------------------------- -->
+      <section class="signup">
+        <div class="signup__copy">
+          <p class="eyebrow">The dispatch</p>
+          <h2>One letter a month. No noise.</h2>
+          <p>
+            New pieces, small essays, and occasional invitations to our Porto
+            studio. Unsubscribe at the footer of any letter.
+          </p>
+        </div>
+        <form class="signup__form" onsubmit="event.preventDefault(); this.reset(); this.querySelector('.signup__ok').hidden = false;">
+          <label for="email">Email address</label>
+          <div class="signup__row">
+            <input
+              id="email"
+              type="email"
+              name="email"
+              required
+              placeholder="you@quietinbox.com"
+              autocomplete="email"
+            />
+            <button class="btn btn--solid" type="submit">Subscribe</button>
+          </div>
+          <p class="signup__ok" hidden>Thank you — see you on the first of the month.</p>
+        </form>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer__top">
+        <p class="footer__wordmark">DriftWell</p>
+        <div class="footer__cols">
+          <div>
+            <h5>Shop</h5>
+            <a href="#">New this week</a>
+            <a href="#">The table</a>
+            <a href="#">The bath</a>
+            <a href="#">The bed</a>
+            <a href="#">Gift cards</a>
+          </div>
+          <div>
+            <h5>Studio</h5>
+            <a href="#">Our story</a>
+            <a href="#">Makers</a>
+            <a href="#">Journal</a>
+            <a href="#">Press</a>
+          </div>
+          <div>
+            <h5>Care</h5>
+            <a href="#">Shipping</a>
+            <a href="#">Returns</a>
+            <a href="#">Contact</a>
+            <a href="#">FAQ</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>&copy; 2026 DriftWell Studio, Unipessoal Lda.</p>
+        <p>Porto · Lisbon</p>
+      </div>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,401 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Low-Tide Carafe — DriftWell</title>
+    <meta
+      name="description"
+      content="Stoneware pouring carafe turned on a foot-kick wheel in Porto. Sand glaze. 1.2L."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Montserrat:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="product.css" />
+  </head>
+  <body>
+    <div class="announce">
+      <p>Complimentary shipping on orders over $120 — ends Sunday.</p>
+    </div>
+
+    <header class="nav">
+      <a class="nav__brand" href="index.html">DriftWell</a>
+      <nav class="nav__links" aria-label="Primary">
+        <a href="index.html#shop">Shop</a>
+        <a href="index.html#collections">Collections</a>
+        <a href="index.html#bundles">Bundles</a>
+        <a href="index.html#journal">Journal</a>
+      </nav>
+      <div class="nav__actions">
+        <button class="nav__icon" aria-label="Search">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        </button>
+        <button class="nav__icon" aria-label="Account">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>
+        </button>
+        <a class="nav__cart" href="#cart" aria-label="Cart">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 7h14l-1.5 11a2 2 0 0 1-2 1.8h-7a2 2 0 0 1-2-1.8L5 7Z"/><path d="M9 7a3 3 0 1 1 6 0"/></svg>
+          <span class="nav__count">2</span>
+        </a>
+      </div>
+    </header>
+
+    <main class="pdp">
+      <!-- breadcrumb -->
+      <nav class="crumbs" aria-label="Breadcrumb">
+        <a href="index.html">Home</a>
+        <span aria-hidden="true">/</span>
+        <a href="index.html#collections">The table</a>
+        <span aria-hidden="true">/</span>
+        <span class="crumbs__current">Low-Tide Carafe</span>
+      </nav>
+
+      <!-- PDP HERO: gallery + buy box -->
+      <section class="pdp__hero">
+        <!-- GALLERY -->
+        <div class="gallery">
+          <div class="gallery__thumbs" role="tablist" aria-label="Product views">
+            <button class="gallery__thumb is-active" data-img="https://picsum.photos/seed/dw-carafe-1/900/1200" aria-label="View 1" role="tab">
+              <img src="https://picsum.photos/seed/dw-carafe-1/200/260" alt="" />
+            </button>
+            <button class="gallery__thumb" data-img="https://picsum.photos/seed/dw-carafe-2/900/1200" aria-label="View 2" role="tab">
+              <img src="https://picsum.photos/seed/dw-carafe-2/200/260" alt="" />
+            </button>
+            <button class="gallery__thumb" data-img="https://picsum.photos/seed/dw-carafe-3/900/1200" aria-label="View 3" role="tab">
+              <img src="https://picsum.photos/seed/dw-carafe-3/200/260" alt="" />
+            </button>
+            <button class="gallery__thumb" data-img="https://picsum.photos/seed/dw-carafe-4/900/1200" aria-label="View 4" role="tab">
+              <img src="https://picsum.photos/seed/dw-carafe-4/200/260" alt="" />
+            </button>
+          </div>
+          <figure class="gallery__main">
+            <img
+              id="galleryMain"
+              src="https://picsum.photos/seed/dw-carafe-1/900/1200"
+              alt="Low-Tide Carafe, sand glaze stoneware, photographed in morning light"
+            />
+            <span class="gallery__tag">Just in</span>
+          </figure>
+        </div>
+
+        <!-- BUY BOX -->
+        <aside class="buybox">
+          <p class="eyebrow">No. 07 · Ceramics</p>
+          <h1>Low-Tide Carafe</h1>
+          <p class="buybox__meta">Stoneware, sand glaze · 1.2L · Porto</p>
+
+          <div class="buybox__price">
+            <span class="buybox__now">$84</span>
+            <span class="buybox__ship">Ships in 3–7 days</span>
+          </div>
+
+          <p class="buybox__lede">
+            Turned on a foot-kick wheel by Bruno Vaz, then rested four days
+            before its first firing. The unglazed foot reveals the red clay
+            beneath — a quiet signature we ask you not to polish away.
+          </p>
+
+          <!-- variants -->
+          <fieldset class="variant">
+            <legend>Glaze</legend>
+            <div class="swatches">
+              <label>
+                <input type="radio" name="glaze" value="sand" checked />
+                <span class="swatch" style="--sw:#e2cfa9" aria-hidden="true"></span>
+                <span class="swatch__label">Sand</span>
+              </label>
+              <label>
+                <input type="radio" name="glaze" value="bone" />
+                <span class="swatch" style="--sw:#eee3cf" aria-hidden="true"></span>
+                <span class="swatch__label">Bone</span>
+              </label>
+              <label>
+                <input type="radio" name="glaze" value="tide" />
+                <span class="swatch" style="--sw:#6b7269" aria-hidden="true"></span>
+                <span class="swatch__label">Tide</span>
+              </label>
+              <label>
+                <input type="radio" name="glaze" value="ember" />
+                <span class="swatch" style="--sw:#a86a34" aria-hidden="true"></span>
+                <span class="swatch__label">Ember</span>
+              </label>
+            </div>
+          </fieldset>
+
+          <fieldset class="variant">
+            <legend>Size</legend>
+            <div class="sizes">
+              <label><input type="radio" name="size" value="s" /><span>800ml</span></label>
+              <label><input type="radio" name="size" value="m" checked /><span>1.2L</span></label>
+              <label><input type="radio" name="size" value="l" /><span>1.6L</span></label>
+            </div>
+          </fieldset>
+
+          <!-- qty + add -->
+          <div class="buybox__row">
+            <div class="qty" role="group" aria-label="Quantity">
+              <button type="button" aria-label="Decrease" data-q="-1">−</button>
+              <input id="qty" type="text" inputmode="numeric" value="1" aria-label="Quantity" />
+              <button type="button" aria-label="Increase" data-q="1">+</button>
+            </div>
+            <button class="btn btn--solid buybox__add" type="button">
+              Add to cart
+              <span class="buybox__dot" aria-hidden="true"></span>
+            </button>
+          </div>
+
+          <button class="buybox__wishlist" type="button">
+            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 20s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.5-7 10-7 10Z"/></svg>
+            Save for later
+          </button>
+
+          <!-- quiet reassurance -->
+          <ul class="promise">
+            <li>
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 7h13l4 4v6h-2"/><circle cx="7" cy="17" r="2"/><circle cx="17" cy="17" r="2"/></svg>
+              Free shipping over $120
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 11h18"/><path d="M5 11V7a7 7 0 0 1 14 0v4"/><rect x="3" y="11" width="18" height="10" rx="2"/></svg>
+              30-day quiet returns
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/></svg>
+              Signed by the maker
+            </li>
+          </ul>
+
+          <!-- accordions -->
+          <div class="accordion">
+            <details open>
+              <summary>Materials & dimensions</summary>
+              <div>
+                <dl>
+                  <div><dt>Body</dt><dd>Red stoneware, 1210°C</dd></div>
+                  <div><dt>Glaze</dt><dd>Food-safe tin/zinc, matte satin</dd></div>
+                  <div><dt>Height</dt><dd>21.4 cm</dd></div>
+                  <div><dt>Diameter</dt><dd>11 cm (base 8 cm)</dd></div>
+                  <div><dt>Weight</dt><dd>960 g</dd></div>
+                  <div><dt>Capacity</dt><dd>1.2 L</dd></div>
+                </dl>
+              </div>
+            </details>
+            <details>
+              <summary>Care</summary>
+              <div>
+                <p>
+                  Hand-wash in warm water with mild soap. Avoid citrus-based
+                  cleansers on the raw foot. Dishwasher-safe on the low cycle,
+                  though we'd rather you didn't.
+                </p>
+              </div>
+            </details>
+            <details>
+              <summary>Shipping & returns</summary>
+              <div>
+                <p>
+                  Dispatched from Porto within three working days. Carriage
+                  paid over $120; $9 flat otherwise. Thirty-day returns,
+                  no questions, unused.
+                </p>
+              </div>
+            </details>
+            <details>
+              <summary>The maker</summary>
+              <div>
+                <p>
+                  Bruno Vaz is a second-generation potter working out of a
+                  terraced studio above the Douro. He has made our carafes
+                  since 2019 — slowly, in batches of thirty.
+                </p>
+              </div>
+            </details>
+          </div>
+        </aside>
+      </section>
+
+      <!-- THE MAKER — editorial band -->
+      <section class="maker">
+        <div class="maker__media">
+          <img src="https://picsum.photos/seed/dw-maker/900/1100" alt="Bruno Vaz in his Porto studio, hands on the wheel" />
+        </div>
+        <div class="maker__body">
+          <p class="eyebrow">The maker · 04</p>
+          <h2>Bruno Vaz, <em>terraced studio</em>, Porto.</h2>
+          <p>
+            Bruno works in batches of thirty. He throws, then rests the piece
+            four days. Then trims, then rests again. It is a slow way to make
+            dishes. We don't ask him to speed up.
+          </p>
+          <dl class="maker__stats">
+            <div><dt>Studio</dt><dd>Douro Left-Bank</dd></div>
+            <div><dt>Partner since</dt><dd>2019</dd></div>
+            <div><dt>Pieces a month</dt><dd>~60</dd></div>
+          </dl>
+        </div>
+      </section>
+
+      <!-- REVIEWS -->
+      <section class="reviews">
+        <header class="section-head">
+          <p class="eyebrow">Kept by · 412 homes</p>
+          <h2>Slow, heavy, alive.</h2>
+          <a class="section-head__link" href="#all-reviews">Read all 147 →</a>
+        </header>
+
+        <div class="reviews__summary">
+          <div class="reviews__score">
+            <span class="reviews__num">4.82</span>
+            <span class="reviews__stars" aria-label="4.82 out of 5">
+              <span style="--w:96.4%"></span>
+            </span>
+            <span class="reviews__count">147 reviews</span>
+          </div>
+          <div class="reviews__bars">
+            <div><span>5</span><i><b style="--w:78%"></b></i><em>115</em></div>
+            <div><span>4</span><i><b style="--w:18%"></b></i><em>26</em></div>
+            <div><span>3</span><i><b style="--w:3%"></b></i><em>4</em></div>
+            <div><span>2</span><i><b style="--w:1%"></b></i><em>2</em></div>
+            <div><span>1</span><i><b style="--w:0%"></b></i><em>0</em></div>
+          </div>
+        </div>
+
+        <ul class="reviews__list">
+          <li>
+            <header>
+              <p class="reviews__name">Mariana Kozlowski</p>
+              <p class="reviews__when">Porto · 11 days ago</p>
+              <span class="reviews__rating" aria-label="5 out of 5"><span style="--w:100%"></span></span>
+            </header>
+            <h4>A quiet object that earns its shelf.</h4>
+            <p>
+              The sand glaze is warmer in person than the photographs — closer
+              to oat than cream. It pours cleanly and the handle sits exactly
+              where you'd want it.
+            </p>
+          </li>
+          <li>
+            <header>
+              <p class="reviews__name">Jemma Holbrook</p>
+              <p class="reviews__when">Verified buyer · 3 weeks ago</p>
+              <span class="reviews__rating" aria-label="5 out of 5"><span style="--w:100%"></span></span>
+            </header>
+            <h4>Heavier than expected. Which I love.</h4>
+            <p>
+              Bought for cut flowers; kept for water at the table. The raw
+              foot stains slightly — as promised — and it's starting to look
+              like it's ours.
+            </p>
+          </li>
+          <li>
+            <header>
+              <p class="reviews__name">Theo Marchetti</p>
+              <p class="reviews__when">Milano · 2 months ago</p>
+              <span class="reviews__rating" aria-label="4 out of 5"><span style="--w:80%"></span></span>
+            </header>
+            <h4>Wish the bone glaze had been in stock.</h4>
+            <p>
+              Ended up with sand, which I don't regret — but it's a small
+              catalogue and things go quickly. Worth the wait regardless.
+            </p>
+          </li>
+        </ul>
+      </section>
+
+      <!-- RELATED -->
+      <section class="related">
+        <header class="section-head">
+          <p class="eyebrow">Lives well beside</p>
+          <h2>Four others, on the same shelf.</h2>
+        </header>
+
+        <div class="related__grid">
+          <a class="pcard" href="#" style="--i:1">
+            <div class="pcard__media"><img src="https://picsum.photos/seed/dw-bowl/700/700" alt="" /></div>
+            <h3>Shallow Stone Bowl</h3>
+            <p class="pcard__meta">Set of two · Sand glaze</p>
+            <p class="pcard__price">$62</p>
+          </a>
+          <a class="pcard" href="#" style="--i:2">
+            <div class="pcard__media"><img src="https://picsum.photos/seed/dw-tray/700/700" alt="" /></div>
+            <h3>Brass Pour Tray</h3>
+            <p class="pcard__meta">Unlacquered, will patina</p>
+            <p class="pcard__price">$128</p>
+          </a>
+          <a class="pcard" href="#" style="--i:3">
+            <div class="pcard__media"><img src="https://picsum.photos/seed/dw-candle/700/700" alt="" /></div>
+            <h3>No. 04 Amber Tallow</h3>
+            <p class="pcard__meta">Hand-poured, 38hr burn</p>
+            <p class="pcard__price">$46</p>
+          </a>
+          <a class="pcard" href="#" style="--i:4">
+            <div class="pcard__media"><img src="https://picsum.photos/seed/dw-vase/700/700" alt="" /></div>
+            <h3>Driftwood Vessel</h3>
+            <p class="pcard__meta">Turned oak, food-safe oil</p>
+            <p class="pcard__price">$92</p>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer__top">
+        <p class="footer__wordmark">DriftWell</p>
+        <div class="footer__cols">
+          <div><h5>Shop</h5>
+            <a href="#">New this week</a>
+            <a href="#">The table</a>
+            <a href="#">The bath</a>
+            <a href="#">The bed</a>
+            <a href="#">Gift cards</a>
+          </div>
+          <div><h5>Studio</h5>
+            <a href="#">Our story</a>
+            <a href="#">Makers</a>
+            <a href="#">Journal</a>
+            <a href="#">Press</a>
+          </div>
+          <div><h5>Care</h5>
+            <a href="#">Shipping</a>
+            <a href="#">Returns</a>
+            <a href="#">Contact</a>
+            <a href="#">FAQ</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>&copy; 2026 DriftWell Studio, Unipessoal Lda.</p>
+        <p>Porto · Lisbon</p>
+      </div>
+    </footer>
+
+    <script>
+      // gallery thumb swap
+      const main = document.getElementById('galleryMain');
+      document.querySelectorAll('.gallery__thumb').forEach((t) => {
+        t.addEventListener('click', () => {
+          document.querySelectorAll('.gallery__thumb').forEach((x) => x.classList.remove('is-active'));
+          t.classList.add('is-active');
+          main.style.opacity = '0';
+          setTimeout(() => {
+            main.src = t.dataset.img;
+            main.style.opacity = '1';
+          }, 180);
+        });
+      });
+
+      // qty stepper
+      const qty = document.getElementById('qty');
+      document.querySelectorAll('.qty button').forEach((b) => {
+        b.addEventListener('click', () => {
+          const n = Math.max(1, (parseInt(qty.value, 10) || 1) + parseInt(b.dataset.q, 10));
+          qty.value = n;
+        });
+      });
+    </script>
+  </body>
+</html>
